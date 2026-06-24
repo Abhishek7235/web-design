@@ -1,2 +1,2 @@
 # web-design
-this is done by frontend with the html and css 
+Thiis is frontend mini project with the html and css 
